@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Petit Bistrot - Restaurant</title>
+    <!-- Lien vers le fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- En-tête avec seulement deux liens simples -->
+    <header id="entete">
+        <h1>Le Petit Bistrot</h1>
+        <nav>
+            <ul class="menu-nav">
+                <li><a href="#carte">La Carte</a></li>
+                <li><a href="#reservation">Réserver</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Section Présentation -->
+    <section id="presentation" class="section-principale">
+        <h2>Bienvenue chez nous</h2>
+        <p>Découvrez une cuisine maison authentique préparée avec des produits frais du marché.</p>
+    </section>
+
+    <!-- Section Carte avec Flexbox -->
+    <section id="carte">
+        <h2>Nos Plats Signatures</h2>
+        <div class="conteneur-plats">
+            <div class="carte-plat">
+                <h3>Burger Maison</h3>
+                <p>Pain brioché, steak haché frais, cheddar affiné et frites maison.</p>
+                <span class="prix">14 €</span>
+            </div>
+            <div class="carte-plat">
+                <h3>Pâtes à la Truffe</h3>
+                <p>Tagliatelles fraîches, crème de truffe noire et copeaux de parmesan.</p>
+                <span class="prix">16 €</span>
+            </div>
+            <div class="carte-plat">
+                <h3>Tiramisu Classique</h3>
+                <p>Recette traditionnelle au café et mascarpone onctueux.</p>
+                <span class="prix">7 €</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Horaires (Tableau HTML) -->
+    <section id="horaires">
+        <h2>Nos Horaires d'Ouverture</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Jour</th>
+                    <th>Midi</th>
+                    <th>Soir</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Lundi - Vendredi</td>
+                    <td>12h00 - 14h30</td>
+                    <td>19h00 - 22h30</td>
+                </tr>
+                <tr>
+                    <td>Samedi</td>
+                    <td>12h00 - 15h00</td>
+                    <td>19h00 - 23h30</td>
+                </tr>
+                <tr>
+                    <td>Dimanche</td>
+                    <td>Fermé</td>
+                    <td>Fermé</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Section Réservation & Téléphone -->
+    <section id="reservation">
+        <h2>Réservation & Téléphone</h2>
+        <p>Pour réserver une table, appelez-nous directement au : <a href="tel:0142685510"><strong>01 42 68 55 10</strong></a></p>
+
+        <h3>Plat du Jour & Simulation</h3>
+        <p id="affichage-plat-jour">Cliquez sur le bouton pour découvrir la suggestion du chef !</p>
+        <button id="btn-suggestion">Voir le plat du jour</button>
+    </section>
+
+    <footer>
+        <p>© 2026 Le Petit Bistrot - <a href="#entete">Retour en haut</a></p>
+    </footer>
+
+    <!-- Lien vers le fichier JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>[cite: 1, 2, 3]
